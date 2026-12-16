@@ -1,0 +1,16 @@
+{
+  "name": "smartenergy-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartEnergy AI - AI-Powered Commercial Building Automation and Energy Optimization System (Software-Only Initial Release)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:simulator": "npm --prefix simulator run dev",
+    "seed": "npm --prefix backend run seed",
+    "test:backend": "npm --prefix backend test",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}
+
