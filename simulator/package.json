@@ -1,0 +1,14 @@
+{
+  "name": "smartenergy-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node index.mjs",
+    "once": "node index.mjs --once"
+  },
+  "dependencies": {
+    "mqtt": "^5.10.4"
+  }
+}
+
